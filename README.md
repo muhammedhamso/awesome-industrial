@@ -134,7 +134,7 @@ may very well, one day, become as popular as JavaScript itself.
 * **[PyTorch](https://www.youtube.com/channel/UCWXI5YeOsh03QvJ59PMaXFw)** - Tutorials and conference talks about PyTorch, a popular, open-source Machine Learning framework.
 * **[RealPars](https://www.youtube.com/c/realpars)** - Short videos, with extremely high production value, covering everything from industrial factory maintenance to industrial control systems to industrial computer programming.
 * **[ROS-Industrial (ROS-I) Consortium](https://www.youtube.com/channel/UCXyGVRiCwUMc1gav-G7z2ew)** - Open-source project that extends the use of the Robot Operating System (ROS) for industrial and manufacturing-oriented use cases. The ROS-I YouTube channel contains talks from industry partners on how they are leveraging ROS-I in industrial robots, presentations on robotics research and recaps of annual ROS-I industry meetings.
-
+* **[StateTick](https://www.youtube.com/@StateTick)** - Short tutorials on building machine control logic as state machines: sequencing, abort and interrupt handling, automated testing of control logic, HMI building, and driving a digital twin.
 ## Trade Shows and Events
 
 Trade shows and recurring events of which a substantial portion is
